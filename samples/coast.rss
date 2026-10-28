@@ -1,0 +1,12 @@
+<rss version="2.0"><channel>
+  <title>Low Tide</title><language>en</language>
+  <item><title>A microphone under the river ice</title>
+    <link>https://tide.example/ice?utm_source=weekly</link>
+    <description>Cracks travel for kilometres under a frozen river. Two field recorders and a tape measure give us a first estimate of the speed of sound in the ice.</description></item>
+  <item><title>Listening for rain on a tin roof</title><link>https://tide.example/rain</link>
+    <description>Compare a rain gauge with a count of the loudest clicks on a field recorder. After twenty minutes the roof begins to drip from a second spot.</description></item>
+  <item><title>Why the lighthouse clock lost four minutes</title><link>https://tide.example/clock</link>
+    <description>We built a paper pendulum trace. The keeper suspected wind, but the clock slowed even on still days.</description></item>
+  <item><title>A second life for old fishing nets</title><link>https://tide.example/nets</link>
+    <description>What happens to torn nets when the last repair shop closes?</description></item>
+</channel></rss>

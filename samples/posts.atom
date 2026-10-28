@@ -1,0 +1,11 @@
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+<title>Dispatches</title>
+<entry><title>A microphone under the river ice</title><link href="https://dispatch.example/ice"/></entry>
+<entry xml:lang="ru"><title>Письма полярной станции</title><link href="https://dispatch.example/mail"/><summary>Как узнать дату отправки, если штемпель засыпало снегом?</summary></entry>
+<entry xml:lang="ru"><title>Когда замолкает озеро</title><link href="https://dispatch.example/lake"/><summary>Полевые записи первой недели после ледостава. Почему на дальнем берегу всё ещё слышны волны?</summary></entry>
+<entry xml:lang="es"><title>El viento entre los raíles</title><link href="https://dispatch.example/rails"/><summary>Una grabación al amanecer en la antigua estación de tren. Se oyen dos notas a la vez.</summary></entry>
+<entry><title>Open studio and summer market</title><link href="https://dispatch.example/market"/><summary>Visit the harbour studio for the summer market.</summary></entry>
+<entry><title>Summer market moves to the old station</title><link href="https://dispatch.example/summer"/><summary>There are three more tables for local makers this year.</summary></entry>
+<entry><title>Counting owls without counting the echoes</title><link href="https://dispatch.example/echo"/><summary>A pair of field recorders at opposite ends of a valley pick up the same bird a few seconds apart. What can we tell from the delay?</summary></entry>
+<entry><title>Drift in a pair of pocket recorders</title><link href="https://dispatch.example/sync"/><summary>A clap at the beginning and end of a field recording shows how far the clocks wander over two hours.</summary></entry>
+</feed>
