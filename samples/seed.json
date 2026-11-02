@@ -1,0 +1,4 @@
+[
+  {"url":"https://tide.example/rain","revision":1,"status":"keep"},
+  {"url":"https://dispatch.example/market","revision":1,"status":"skip"}
+]
