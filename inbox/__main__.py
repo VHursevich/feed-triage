@@ -28,7 +28,11 @@ def main(argv=None):
     try:
         if args.task != "import" and not args.db.is_file():
             raise ValueError("import a feed first")
-        with archive(args.db) as db:
+        with archive(
+            args.db,
+            readonly=args.task not in ("import", "apply"),
+            initialize=args.task == "import",
+        ) as db:
             if args.task == "import":
                 print(json.dumps(import_files(db, args.files)))
             elif args.task == "stats":
