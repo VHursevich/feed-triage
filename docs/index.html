@@ -81,8 +81,10 @@ function render(){
     const r=current
     page.append(node('small',[r.source,r.lang,r.copies?r.copies+' reprint(s)':'',labels[r.status]].filter(Boolean).join(' · ')),
       node('h2',r.title),node('p',r.summary||'No summary supplied.'))
-    const url=new URL(r.url)
-    if(url.hostname.endsWith('.example')) page.append(node('em','Fictional sample · '+url.hostname))
+    let url
+    try{url=new URL(r.url)}catch{url=null}
+    if(!url)page.append(node('em','Article address is unavailable.'))
+    else if(url.hostname.endsWith('.example')) page.append(node('em','Fictional sample · '+url.hostname))
     else if(['https:','http:'].includes(url.protocol)){
       const a=node('a','Read on '+url.hostname+' ↗')
       a.href=r.url;a.rel='noreferrer';a.target='_blank';page.append(a)
